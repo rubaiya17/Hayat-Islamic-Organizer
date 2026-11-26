@@ -32,11 +32,6 @@ The main idea behind this project is to bring useful Islamic features together i
 3. Update your daily activities and reading progress.
 4. Use the tracker to review your progress and maintain your routine.
 
-## Live Website
-
-[Hayat - Islamic Life Organizer](https://rubaiya17.github.io/Hayat-Iskamic-Organizer/)
-
-
 ## Note
 
 The application stores supported data in the browser's Local Storage.
